@@ -1,0 +1,22 @@
+{
+  "name": "ccopyright-r11-autofill",
+  "version": "1.0.0",
+  "description": "中国版权保护中心 R11 软著登记表单机械填报助手（只填报到确认页，最终提交与签章由本人完成）",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "auth": "node scripts/refresh_auth.js",
+    "address": "node scripts/save_address.js",
+    "pdf": "python scripts/build_plain_pdf.py",
+    "fill": "node scripts/fill_form.js",
+    "fill:dry": "node scripts/fill_form.js --dry-run"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  },
+  "comment": "使用 playwright-core：不下载任何浏览器二进制，仅复用系统已安装的 Chrome（channel: chrome）。切勿执行 playwright install。",
+  "engines": {
+    "node": ">=18"
+  }
+}

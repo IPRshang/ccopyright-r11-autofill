@@ -1,0 +1,35 @@
+# ===== 敏感数据：绝不提交 =====
+# 登录态（含 Cookie，等同于账号密码）
+config/auth_cc.json
+config/*.json
+!config/app.config.example.json
+
+# 用户填写的真实业务数据
+data/application.json
+data/*.json
+!data/application.example.json
+
+# 真实材料（源程序、手册、PDF、扫描件）
+materials/
+*.pdf
+*.docx
+*.doc
+*.zip
+
+# 运行截图与临时产物
+output/
+*.log
+
+# 浏览器 profile（可能含登录态）
+_profile*/
+profiles/
+
+# ===== 依赖与环境 =====
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.swp

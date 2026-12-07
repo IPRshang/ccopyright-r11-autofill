@@ -1,0 +1,55 @@
+{
+  "_说明": "每个软件一份。复制本文件为 application.json 并填写。application.json 已被 .gitignore 忽略，不会上传。本模板全部是占位示例。",
+  "_合规": "软件主要功能必须来自真实研发材料原文，禁止 AI 代写；本工具只做机械搬运与格式转换，不生成任何软件内容。",
+
+  "software": {
+    "name": "⚠️请填写软件全称（不带版本号）",
+    "version": "V1.0",
+    "shortName": "",
+    "devCompleteDate": "⚠️请填写开发完成日期 YYYY-MM-DD",
+    "devHardware": "⚠️开发环境（填写真实内容）",
+    "runHardware": "⚠️运行环境（填写真实内容）",
+    "devOs": "⚠️开发操作系统（填写真实内容）",
+    "devTools": "⚠️开发工具（填写真实内容）",
+    "runPlatform": "⚠️运行平台（填写真实内容）",
+    "runSupport": "⚠️运行支撑环境（填写真实内容）",
+    "languages": ["⚠️编程语言，如 C#", "Java"],
+    "sourceLinesClaimed": "⚠️源程序总行数（整数，按源文件“共N行”求和）",
+    "devPurpose": "⚠️开发目的（填写真实内容）",
+    "field": "⚠️面向领域（填写真实内容）",
+    "mainFunction": {
+      "text": "⚠️请从研发真实材料（如用户操作手册附录A）原文复制粘贴，500-1300字，禁止AI代写/润色。",
+      "source": "注明来源文件与章节，便于复核",
+      "charCount": 0
+    },
+    "techFeature": {
+      "category": "物联网软件",
+      "detail": "⚠️技术特点，来自真实研发材料（填写真实内容）"
+    }
+  },
+
+  "copyrightOwner": {
+    "name": "⚠️著作权人单位全称（须与营业执照一致）",
+    "type": "企业法人",
+    "idType": "营业执照",
+    "idNo": "⚠️统一社会信用代码",
+    "country": "中国",
+    "address": "⚠️单位注册地址"
+  },
+
+  "creator": {
+    "name": "⚠️创作人真实姓名",
+    "idType": "居民身份证",
+    "idNo": "⚠️身份证号",
+    "mobile": "⚠️手机号",
+    "email": "⚠️邮箱",
+    "share": 100,
+    "department": "⚠️所属部门（可选）"
+  },
+
+  "documents": {
+    "_说明": "生成明文PDF后，把路径填到下面两项；相对路径以仓库根目录为基准。",
+    "sourceProgramPdf": "⚠️materials/源程序_前30后30页.pdf",
+    "userManualPdf": "⚠️materials/用户操作手册.pdf"
+  }
+}

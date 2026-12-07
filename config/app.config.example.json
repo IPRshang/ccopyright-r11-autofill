@@ -1,0 +1,56 @@
+{
+  "_说明": "首次使用：复制本文件为 app.config.json 并填写。app.config.json 已被 .gitignore 忽略，不会上传。本模板全部是占位示例，无任何真实数据。",
+  "_填写提示": "带 ⚠️ 的字段必须改成你自己的真实值，否则预检会拦截。",
+
+  "paths": {
+    "_说明": "路径配置。相对路径以本仓库根目录为基准；也可用绝对路径。",
+    "authFile": "config/auth_cc.json",
+    "dataFile": "data/application.json",
+    "materialDir": "materials",
+    "outputDir": "output"
+  },
+
+  "browser": {
+    "_说明": "Chrome 路径。留空则按系统常见位置自动探测；Mac/Linux 通常可留空。",
+    "chromePath": "",
+    "_channel": "默认使用系统 Chrome（channel: chrome），不会下载浏览器。",
+    "headless": false
+  },
+
+  "site": {
+    "home": "https://register.ccopyright.com.cn/registration.html#/registerSoft",
+    "r11": "https://register.ccopyright.com.cn/r11.html#",
+    "address": "https://register.ccopyright.com.cn/address.html"
+  },
+
+  "account": {
+    "_说明": "登录身份：机构账号选【我是申请人】，代理人账号选【我是代理人】。",
+    "entryRole": "我是申请人",
+    "_entryRole": "我是申请人 / 我是代理人"
+  },
+
+  "defaults": {
+    "_说明": "常规默认值，可按本单位习惯修改；每次填报仍以 data/application.json 为准。",
+    "category": "应用软件",
+    "devMode": "原创",
+    "devType": "单独开发",
+    "publishStatus": "未发表",
+    "rightAcquire": "原始取得",
+    "rightScope": "全部权利",
+    "techFeatureCategory": "物联网软件",
+    "languages": ["C#", "HTML"]
+  },
+
+  "contactAddress": {
+    "_说明": "⚠️ 证书邮寄地址，事先在【账号管理→地址管理】维护好并设为默认；save_address.js 可自动填。",
+    "receiver": "⚠️请填写收件人真实姓名",
+    "company": "⚠️请填写收件单位全称",
+    "country": "中国",
+    "province": "⚠️请填写省份（如 广东，不带“省”字）",
+    "city": "⚠️请填写城市（如 珠海，不带“市”字）",
+    "district": "⚠️请填写区县（如 香洲区，带“区”字）",
+    "detail": "⚠️请填写详细地址（30字以内）",
+    "zip": "⚠️请填写6位邮编（必填，留空保存会失败）",
+    "mobile": "⚠️请填写11位手机号"
+  }
+}
